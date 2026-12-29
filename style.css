@@ -218,3 +218,82 @@ p {
     }
 }
 
+/* Projects Section */
+.projects-section {
+    padding: 80px 10%;
+    background-color: white;
+    text-align: center;
+}
+
+.projects-intro {
+    color: #666666;
+    margin-bottom: 35px;
+}
+
+.projects-container {
+    max-width: 950px;
+    margin: auto;
+}
+
+.project-card {
+    background-color: #F8F0FF;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+    border: 1px solid #E9D5FF;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.project-tag {
+    display: inline-block;
+    background-color: #8B5CF6;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.project-card h3 {
+    color: #5B21B6;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.project-card h4 {
+    color: #5B21B6;
+    margin-bottom: 12px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    background-color: white;
+    color: #7C3AED;
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.project-link {
+    color: #8B5CF6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
