@@ -166,3 +166,55 @@ p {
     color: #555555;
 }
 
+/* Technical Skills Section */
+.skills-section {
+    padding: 80px 10%;
+    background-color: #F8F0FF;
+    text-align: center;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    color: #8B5CF6;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.skill-card p {
+    color: #555555;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+/* Responsive Skills Layout */
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
+
