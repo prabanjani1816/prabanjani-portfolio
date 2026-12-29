@@ -332,3 +332,16 @@ p {
 .contact-details a:hover {
     color: #5B21B6;
 }
+/* Footer */
+.footer {
+    background-color: #5B21B6;
+    color: white;
+    text-align: center;
+    padding: 25px 10%;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 5px 0;
+    color: white;
+}
