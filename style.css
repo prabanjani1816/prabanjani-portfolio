@@ -69,3 +69,75 @@ p {
     color: #8B5CF6;
 }
 
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.welcome {
+    color: #8B5CF6;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-top: 15px;
+    color: #333333;
+}
+
+.hero h1 span {
+    color: #8B5CF6;
+}
+
+.hero h2 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 20px auto;
+}
+
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: #8B5CF6;
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid #8B5CF6;
+    color: #8B5CF6;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
