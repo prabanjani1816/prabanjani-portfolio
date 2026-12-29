@@ -141,3 +141,28 @@ p {
     transform: translateY(-3px);
 }
 
+/* About Me Section */
+.about-section {
+    padding: 80px 10%;
+    background-color: white;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    color: #8B5CF6;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    color: #555555;
+}
+
