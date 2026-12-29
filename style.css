@@ -306,4 +306,29 @@ p {
     font-weight: bold;
     text-decoration: none;
 }
+/* Contact Section */
+.contact-section {
+    padding: 80px 10%;
+    background-color: #F8F0FF;
+    text-align: center;
+}
 
+.contact-section p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details a {
+    color: #8B5CF6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    color: #5B21B6;
+}
