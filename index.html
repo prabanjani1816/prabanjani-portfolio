@@ -273,7 +273,20 @@
         </div>
 
     </section>
+    .projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
 
+/* Responsive Projects Layout */
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
 
 
     <h1>Hi, I'm Prabanjani</h1>
